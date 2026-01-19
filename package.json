@@ -1,0 +1,7 @@
+{
+  "name": "ag-grid-example",
+  "dependencies": {
+    "ag-grid-community": "33.1.0",
+    "ag-grid-enterprise": "33.1.0"
+  }
+}
